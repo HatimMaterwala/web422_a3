@@ -62,7 +62,8 @@ export default function Register() {
             onChange={(e) => setPassword2(e.target.value)}
           />
         </Form.Group>
-      { warning && ( <><br /><Alert variant="danger">{warning}</Alert></> )}
+        <br />
+      { warning && ( <><Alert variant="danger">{warning}</Alert></> )}
         <Button variant="primary" className="pull-right" type="submit">
           Register
         </Button>
