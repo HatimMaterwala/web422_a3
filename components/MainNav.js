@@ -17,7 +17,7 @@ const MainNav = () => {
     <Navbar expand="lg" className="navbar-dark bg-primary">
       <Container>
         <Navbar.Brand as={Link} href="/">
-          Hatim Materwala
+          Hatim Harshadbhai Patel
         </Navbar.Brand>
         <Navbar.Toggle aria-controls="basic-navbar-nav" />
         <Navbar.Collapse id="basic-navbar-nav">
